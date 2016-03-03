@@ -9,7 +9,7 @@
 
 使用方法如下
 ### 添加Maven依赖
-```java
+```xml
 <dependency>
     <groupId>org.springframework</groupId>
     <artifactId>spring-aspects</artifactId>

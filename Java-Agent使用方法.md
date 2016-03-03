@@ -1,6 +1,6 @@
 LogAgent 使用说明:
 ### 添加Maven依赖
-```
+```xml
 <dependency>
     <groupId>org.mokey.acupple</groupId>
     <artifactId>dashcam-agent</artifactId>
